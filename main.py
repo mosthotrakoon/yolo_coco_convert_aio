@@ -39,7 +39,7 @@ def coco_dataset(coco_split):
             'info': {
                 'description': f'my_{mode}_dataset',
                 'version': '1.0',
-                'data_created': f'{date.year}/{date.month:02d}/{date.day:02d}'
+                'date_created': f'{date.year}/{date.month:02d}/{date.day:02d}'
             },
             'licenses': [],
             'images': None,
